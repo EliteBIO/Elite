@@ -1,0 +1,27 @@
+[31-Jul-2022 09:15:12 Asia/Kolkata] PHP Fatal error:  Uncaught Twig_Error_Loader: Unable to find template "payment.twig" (looked into: /home/thein/smmbooster.in/app/views/custom1.0). in /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Loader/Filesystem.php:226
+Stack trace:
+#0 /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Loader/Filesystem.php(143): Twig_Loader_Filesystem->findTemplate('payment.twig')
+#1 /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Environment.php(270): Twig_Loader_Filesystem->getCacheKey('payment.twig')
+#2 /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Environment.php(350): Twig_Environment->getTemplateClass('payment.twig')
+#3 /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Environment.php(289): Twig_Environment->loadTemplate('payment.twig')
+#4 /home/thein/smmbooster.in/index.php(145): Twig_Environment->render('payment.twig', Array)
+#5 {main}
+  thrown in /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Loader/Filesystem.php on line 226
+[31-Jul-2022 09:16:29 Asia/Kolkata] PHP Fatal error:  Uncaught Twig_Error_Loader: Unable to find template "payment.twig" (looked into: /home/thein/smmbooster.in/app/views/custom1.0). in /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Loader/Filesystem.php:226
+Stack trace:
+#0 /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Loader/Filesystem.php(143): Twig_Loader_Filesystem->findTemplate('payment.twig')
+#1 /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Environment.php(270): Twig_Loader_Filesystem->getCacheKey('payment.twig')
+#2 /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Environment.php(350): Twig_Environment->getTemplateClass('payment.twig')
+#3 /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Environment.php(289): Twig_Environment->loadTemplate('payment.twig')
+#4 /home/thein/smmbooster.in/index.php(145): Twig_Environment->render('payment.twig', Array)
+#5 {main}
+  thrown in /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Loader/Filesystem.php on line 226
+[31-Jul-2022 09:16:33 Asia/Kolkata] PHP Fatal error:  Uncaught Twig_Error_Loader: Unable to find template "payment.twig" (looked into: /home/thein/smmbooster.in/app/views/custom1.0). in /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Loader/Filesystem.php:226
+Stack trace:
+#0 /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Loader/Filesystem.php(143): Twig_Loader_Filesystem->findTemplate('payment.twig')
+#1 /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Environment.php(270): Twig_Loader_Filesystem->getCacheKey('payment.twig')
+#2 /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Environment.php(350): Twig_Environment->getTemplateClass('payment.twig')
+#3 /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Environment.php(289): Twig_Environment->loadTemplate('payment.twig')
+#4 /home/thein/smmbooster.in/index.php(207): Twig_Environment->render('payment.twig', Array)
+#5 {main}
+  thrown in /home/thein/smmbooster.in/vendor/twig/twig/lib/Twig/Loader/Filesystem.php on line 226
